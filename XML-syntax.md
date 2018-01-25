@@ -1,4 +1,4 @@
-
+'''
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
     There are two types of id for crawlers. The cleaner, and apps.
@@ -33,4 +33,4 @@
     find=""    supports 'glob', file, walk_files or 'walk_all'
     upath=""   Takes Unix path Path path. supports notions like '~'
     path=""    Takes a Dos (Windows) path. supports environment variables
-    rpath=""   Windows regestry paths - This can only delete -->
+    rpath=""   Windows regestry paths - This can only delete -->'''
